@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-11-29T08:25:02Z",
+ "generated_at": "2026-11-29T08:30:03Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -212,9 +212,9 @@
    "guardian": {
     "state": "p1",
     "active": 7,
-    "alerts_24h": 24,
+    "alerts_24h": 25,
     "recoveries_24h": 0,
-    "last_check_at": "2026-11-29T08:25:02Z",
+    "last_check_at": "2026-11-29T08:29:01Z",
     "interval": "every minute"
    },
    "flow_auditor": {
@@ -254,6 +254,11 @@
   ],
   "events": [
    {
+    "at": "2026-11-29T08:29:01Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: unfunded shadow down"
+   },
+   {
     "at": "2026-11-29T07:08:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: hermes job disabled flexible provider router"
@@ -277,11 +282,6 @@
     "at": "2026-11-29T06:51:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: hermes router not active"
-   },
-   {
-    "at": "2026-11-29T06:38:01Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: hermes router stale"
    },
    {
     "at": "2026-11-20T07:51:36Z",
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-11-29T08:24:52Z",
+    "updated_at": "2026-11-29T08:28:53Z",
     "detail": "gated"
    },
    {
@@ -500,7 +500,7 @@
     }
    ],
    "metric": "Brier score: lower is better",
-   "verdict": "Brain does not beat the market yet: on 360 untouched city-days (11 cities, 36 days) the best model (challenger) has…",
+   "verdict": "Brain does not beat the market yet: on 361 untouched city-days (11 cities, 36 days) the best model (challenger) has…",
    "verdict_tone": "bad",
    "labelled_city_days": 382,
    "waiting_city_days": 13,
