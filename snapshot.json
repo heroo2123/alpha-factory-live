@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T20:45:02Z",
+ "generated_at": "2026-12-01T20:50:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -210,11 +210,11 @@
   ],
   "self_healing": {
    "guardian": {
-    "state": "p1",
-    "active": 7,
+    "state": "p0",
+    "active": 9,
     "alerts_24h": 24,
     "recoveries_24h": 0,
-    "last_check_at": "2026-12-01T20:44:02Z",
+    "last_check_at": "2026-12-01T20:49:01Z",
     "interval": "every minute"
    },
    "flow_auditor": {
@@ -254,6 +254,16 @@
   ],
   "events": [
    {
+    "at": "2026-12-01T20:47:02Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: financial boundary"
+   },
+   {
+    "at": "2026-12-01T20:47:02Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: unfunded shadow down"
+   },
+   {
     "at": "2026-12-01T19:25:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: hermes job disabled flexible provider router"
@@ -272,16 +282,6 @@
     "at": "2026-12-01T19:11:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: hermes router not active"
-   },
-   {
-    "at": "2026-12-01T19:00:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: no verified code delivery 2h"
-   },
-   {
-    "at": "2026-12-01T18:58:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: hermes router stale"
    },
    {
     "at": "2026-11-20T07:51:36Z",
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-01T20:43:30Z",
+    "updated_at": "2026-12-01T20:49:31Z",
     "detail": "gated"
    },
    {
