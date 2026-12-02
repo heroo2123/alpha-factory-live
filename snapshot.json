@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T13:15:02Z",
+ "generated_at": "2026-12-02T13:20:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -212,9 +212,9 @@
    "guardian": {
     "state": "p0",
     "active": 12,
-    "alerts_24h": 22,
-    "recoveries_24h": 1,
-    "last_check_at": "2026-12-02T13:15:03Z",
+    "alerts_24h": 23,
+    "recoveries_24h": 0,
+    "last_check_at": "2026-12-02T13:19:01Z",
     "interval": "every minute"
    },
    "flow_auditor": {
@@ -254,6 +254,21 @@
   ],
   "events": [
    {
+    "at": "2026-12-02T13:17:01Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: full suite not green"
+   },
+   {
+    "at": "2026-12-02T13:17:01Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: hermes router not active"
+   },
+   {
+    "at": "2026-12-02T13:17:01Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: hermes job failed evidence qualification registry"
+   },
+   {
     "at": "2026-12-02T13:03:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: hermes router stale"
@@ -267,21 +282,6 @@
     "at": "2026-12-02T12:53:01Z",
     "kind": "warn",
     "text": "Guardian raised an alert: unfunded shadow down"
-   },
-   {
-    "at": "2026-12-02T12:25:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: financial boundary"
-   },
-   {
-    "at": "2026-12-02T11:54:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: financial boundary"
-   },
-   {
-    "at": "2026-12-02T11:33:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: evidence 48 registry stale"
    },
    {
     "at": "2026-11-20T07:51:36Z",
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-02T13:13:50Z",
+    "updated_at": "2026-12-02T13:19:53Z",
     "detail": "gated"
    },
    {
@@ -503,14 +503,14 @@
    "verdict": "Brain does not beat the market yet: on 394 untouched city-days (11 cities, 39 days) the best model (challenger) has…",
    "verdict_tone": "bad",
    "labelled_city_days": 415,
-   "waiting_city_days": 10,
+   "waiting_city_days": 20,
    "labelled_days": 40,
    "captured_days_waiting": 0,
    "stations": 11,
    "calibrated": false,
    "automatic_promotion": false,
    "challenger_trained": true,
-   "updated_at": "2026-12-02T12:17:05Z",
+   "updated_at": "2026-12-02T13:17:05Z",
    "funding_bar": [
     {
      "item": "Passes a preregistered historical test (frozen model)",
