@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T07:25:02Z",
+ "generated_at": "2026-12-02T07:30:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -212,9 +212,9 @@
    "guardian": {
     "state": "p0",
     "active": 12,
-    "alerts_24h": 24,
+    "alerts_24h": 26,
     "recoveries_24h": 0,
-    "last_check_at": "2026-12-02T07:25:01Z",
+    "last_check_at": "2026-12-02T07:29:01Z",
     "interval": "every minute"
    },
    "flow_auditor": {
@@ -254,6 +254,16 @@
   ],
   "events": [
    {
+    "at": "2026-12-02T07:29:01Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: evidence to review handoff stale"
+   },
+   {
+    "at": "2026-12-02T07:29:01Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: hermes job disabled flexible provider router"
+   },
+   {
     "at": "2026-12-02T07:24:01Z",
     "kind": "warn",
     "text": "Guardian raised an alert: agent4 qa evidence stale"
@@ -267,16 +277,6 @@
     "at": "2026-12-02T07:18:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: engineering regression selftest failed"
-   },
-   {
-    "at": "2026-12-02T07:15:03Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: full suite not green"
-   },
-   {
-    "at": "2026-12-02T07:15:03Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: hermes router not active"
    },
    {
     "at": "2026-12-02T07:15:03Z",
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-02T07:23:32Z",
+    "updated_at": "2026-12-02T07:29:38Z",
     "detail": "gated"
    },
    {
@@ -500,7 +500,7 @@
     }
    ],
    "metric": "Brier score: lower is better",
-   "verdict": "Brain does not beat the market yet: on 386 untouched city-days (11 cities, 39 days) the best model (challenger) has…",
+   "verdict": "Brain does not beat the market yet: on 391 untouched city-days (11 cities, 39 days) the best model (challenger) has…",
    "verdict_tone": "bad",
    "labelled_city_days": 412,
    "waiting_city_days": 13,
