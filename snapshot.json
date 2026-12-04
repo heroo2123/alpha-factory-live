@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T14:45:02Z",
+ "generated_at": "2026-12-04T14:50:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -375,7 +375,7 @@
    "status_at": "2026-11-23T17:53:14Z",
    "heartbeat_at": null,
    "real_orders_sent": false,
-   "trading_executor_locked": false,
+   "trading_executor_locked": true,
    "days_with_market_data": 1,
    "days_with_paper_decisions": 0,
    "scanner": {
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-04T14:43:07Z",
+    "updated_at": "2026-12-04T14:49:15Z",
     "detail": "gated"
    },
    {
