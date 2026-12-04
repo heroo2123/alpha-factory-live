@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T07:25:02Z",
+ "generated_at": "2026-12-04T07:30:03Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -212,9 +212,9 @@
    "guardian": {
     "state": "p0",
     "active": 12,
-    "alerts_24h": 24,
+    "alerts_24h": 27,
     "recoveries_24h": 0,
-    "last_check_at": "2026-12-04T07:25:02Z",
+    "last_check_at": "2026-12-04T07:29:02Z",
     "interval": "every minute"
    },
    "flow_auditor": {
@@ -254,6 +254,21 @@
   ],
   "events": [
    {
+    "at": "2026-12-04T07:29:02Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: full suite not green"
+   },
+   {
+    "at": "2026-12-04T07:29:02Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: hermes router not active"
+   },
+   {
+    "at": "2026-12-04T07:29:02Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: hermes job failed evidence qualification registry"
+   },
+   {
     "at": "2026-12-04T07:13:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: financial boundary"
@@ -267,21 +282,6 @@
     "at": "2026-12-04T07:09:02Z",
     "kind": "warn",
     "text": "Guardian raised an alert: no verified code delivery 2h"
-   },
-   {
-    "at": "2026-12-04T07:05:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: unfunded shadow down"
-   },
-   {
-    "at": "2026-12-04T06:43:01Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: financial boundary"
-   },
-   {
-    "at": "2026-12-04T06:12:02Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: financial boundary"
    },
    {
     "at": "2026-11-20T07:51:36Z",
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-04T07:24:56Z",
+    "updated_at": "2026-12-04T07:28:59Z",
     "detail": "gated"
    },
    {
@@ -500,7 +500,7 @@
     }
    ],
    "metric": "Brier score: lower is better",
-   "verdict": "Brain does not beat the market yet: on 405 untouched city-days (11 cities, 41 days) the best model (challenger) has…",
+   "verdict": "Brain does not beat the market yet: on 407 untouched city-days (11 cities, 41 days) the best model (challenger) has…",
    "verdict_tone": "bad",
    "labelled_city_days": 428,
    "waiting_city_days": 17,
