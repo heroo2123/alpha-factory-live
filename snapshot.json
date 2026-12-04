@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T01:00:02Z",
+ "generated_at": "2026-12-04T01:05:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -212,9 +212,9 @@
    "guardian": {
     "state": "p0",
     "active": 12,
-    "alerts_24h": 24,
+    "alerts_24h": 25,
     "recoveries_24h": 0,
-    "last_check_at": "2026-12-04T00:59:02Z",
+    "last_check_at": "2026-12-04T01:04:02Z",
     "interval": "every minute"
    },
    "flow_auditor": {
@@ -232,7 +232,7 @@
      "flow go2 lane not polled",
      "flow glm plan lane dead"
     ],
-    "last_check_at": "2026-12-04T00:50:03Z",
+    "last_check_at": "2026-12-04T01:00:03Z",
     "interval": "every 10 minutes"
    },
    "operator": {
@@ -254,6 +254,11 @@
   ],
   "events": [
    {
+    "at": "2026-12-04T01:04:02Z",
+    "kind": "warn",
+    "text": "Guardian raised an alert: unfunded shadow down"
+   },
+   {
     "at": "2026-12-04T00:37:01Z",
     "kind": "warn",
     "text": "Guardian raised an alert: financial boundary"
@@ -267,11 +272,6 @@
     "at": "2026-12-03T23:45:03Z",
     "kind": "warn",
     "text": "Guardian raised an alert: evidence 48 registry stale"
-   },
-   {
-    "at": "2026-12-03T23:39:01Z",
-    "kind": "warn",
-    "text": "Guardian raised an alert: agent4 qa evidence stale"
    },
    {
     "at": "2026-12-03T23:39:01Z",
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-04T00:58:53Z",
+    "updated_at": "2026-12-04T01:04:55Z",
     "detail": "gated"
    },
    {
