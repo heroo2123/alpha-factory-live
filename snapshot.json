@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T16:35:01Z",
+ "generated_at": "2026-12-04T16:40:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -398,7 +398,7 @@
     "name": "NOAA GEFS ensemble",
     "role": "forecast input for the brain",
     "health": "live",
-    "updated_at": "2026-12-04T15:37:02Z",
+    "updated_at": "2026-12-04T16:37:02Z",
     "detail": "multi-city capture complete"
    },
    {
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-04T16:34:26Z",
+    "updated_at": "2026-12-04T16:38:28Z",
     "detail": "gated"
    },
    {
