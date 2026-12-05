@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T11:25:01Z",
+ "generated_at": "2026-12-05T11:30:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-05T11:24:03Z",
+    "updated_at": "2026-12-05T11:28:05Z",
     "detail": "gated"
    },
    {
@@ -500,7 +500,7 @@
     }
    ],
    "metric": "Brier score: lower is better",
-   "verdict": "Brain does not beat the market yet: on 422 untouched city-days (11 cities, 42 days) the best model (challenger) has…",
+   "verdict": "Brain does not beat the market yet: on 424 untouched city-days (11 cities, 42 days) the best model (challenger) has…",
    "verdict_tone": "bad",
    "labelled_city_days": 445,
    "waiting_city_days": 10,
