@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T14:15:01Z",
+ "generated_at": "2026-12-05T14:20:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -412,8 +412,8 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-05T14:13:04Z",
-    "detail": "gated"
+    "updated_at": "2026-12-05T14:19:07Z",
+    "detail": "observations retained"
    },
    {
     "name": "ECMWF IFS / AIFS",
@@ -510,7 +510,7 @@
    "calibrated": false,
    "automatic_promotion": false,
    "challenger_trained": true,
-   "updated_at": "2026-12-05T13:17:03Z",
+   "updated_at": "2026-12-05T14:17:02Z",
    "funding_bar": [
     {
      "item": "Passes a preregistered historical test (frozen model)",
