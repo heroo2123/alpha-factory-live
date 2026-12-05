@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T07:15:01Z",
+ "generated_at": "2026-12-05T07:20:02Z",
  "about": "Live, read-only view of an AI-run software factory building an unfunded weather prediction-market bot. Paper only: no money.",
  "factory": {
   "stations": [
@@ -412,7 +412,7 @@
     "name": "Xweather PWS",
     "role": "personal weather stations (lead signal)",
     "health": "live",
-    "updated_at": "2026-12-05T07:13:59Z",
+    "updated_at": "2026-12-05T07:20:02Z",
     "detail": "gated"
    },
    {
@@ -477,20 +477,20 @@
     {
      "key": "brain",
      "name": "Brain (current model)",
-     "brier": 0.876,
-     "city_days": 434
+     "brier": 0.8752,
+     "city_days": 437
     },
     {
      "key": "challenger",
      "name": "Challenger (research)",
-     "brier": 0.8193,
-     "city_days": 434
+     "brier": 0.8189,
+     "city_days": 437
     },
     {
      "key": "market",
      "name": "Market price",
-     "brier": 0.6236,
-     "city_days": 434
+     "brier": 0.6218,
+     "city_days": 437
     },
     {
      "key": "equal",
@@ -502,15 +502,15 @@
    "metric": "Brier score: lower is better",
    "verdict": "Brain does not beat the market yet: on 414 untouched city-days (11 cities, 41 days) the best model (challenger) has…",
    "verdict_tone": "bad",
-   "labelled_city_days": 435,
-   "waiting_city_days": 20,
+   "labelled_city_days": 438,
+   "waiting_city_days": 17,
    "labelled_days": 40,
    "captured_days_waiting": 0,
    "stations": 11,
    "calibrated": false,
    "automatic_promotion": false,
    "challenger_trained": true,
-   "updated_at": "2026-12-05T06:17:02Z",
+   "updated_at": "2026-12-05T07:17:02Z",
    "funding_bar": [
     {
      "item": "Passes a preregistered historical test (frozen model)",
